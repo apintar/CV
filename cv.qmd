@@ -1,19 +1,51 @@
+---
+format: 
+  html: default
+  pdf: 
+    include-in-header: tex_header.tex
+---
 
-:::{style="text-align: center;"}
-# **Adam L. Pintar**
-&nbsp;  
-&nbsp;  
-Statistical Engineering Division  
-National Institute of Standards & Technology  
-100 Bureau Drive, MS 8980  
-Gaithersburg, MD 20899  
-&nbsp;  
-**Email**: adam.pintar@nist.gov  
-**Office**: Bldg. 222-A263  
-**Phone**: (301)975-4554  
+```{=html}
+<style>
+.center { text-align: center; font-size: 2rem; font-weight: bold; }
+</style>
+```
+
+```{=html}
+<style>
+.flushright { text-align: right; }
+</style>
+```
+
+:::{.center data-latex=""}
+```{=latex}
+\begingroup\fontsize{18}{20}\bfseries
+```
+Adam L. Pintar
+```{=latex}
+\endgroup
+```
 :::
 
-## Education ##
+:::: {layout-ncol=2}
+
+::: {.left-col}
+Mail Stop 8980  
+Statistical Engineering Division  
+National Institute of Standards & Technology  
+100 Bureau Drive  
+Gaithersburg, MD 20899  
+:::
+
+::: {.flushright data-latex=""}
+adam.pintar@nist.gov  
+(301)975-4554  
+Bldg 222, Ste A263  
+:::
+
+::::
+
+## Education  
 
 ---
 
@@ -30,8 +62,6 @@ Gaithersburg, MD 20899
       Distributions
 - **B.S. in Mathematics**; minor in Computing  
   *Pittsburg State University*, Pittsburg, KS, May, 2003
-
-\pagebreak
 
 ## Research Interests ##
 
