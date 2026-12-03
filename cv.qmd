@@ -1,8 +1,13 @@
 ---
+colorlinks: true
+linkcolor: blue    # Color for internal links (e.g., table of contents, cross-refs)
+urlcolor: blue      # Color for external URLs (use 'black' for plain text look)
+citecolor: black    # Color for citations
 format: 
   html: default
   pdf: 
     include-in-header: tex_header.tex
+    keep-tex: true
 ---
 
 ```{=html}
@@ -47,8 +52,6 @@ Bldg 222, Ste A263
 
 ## Education  
 
----
-
 - **Ph.D. in Statistics**  
   *Iowa State University*, Ames, IA, December, 2010
     - Dissertation Title: Model Selection for Good Estimation or
@@ -65,8 +68,6 @@ Bldg 222, Ste A263
 
 ## Research Interests ##
 
----
-
 - Model Selection
 - Bayesian Methods
 - Experiment Design
@@ -76,8 +77,6 @@ Bldg 222, Ste A263
 - Machine Learning
 
 ## Professional Experience ##
-
----
 
 - **Statistical Engineering Division, National Institute of Standards
   & Technology (NIST)**, Gaithersburg, MD
@@ -94,8 +93,6 @@ Bldg 222, Ste A263
     - *August 07 - September 10* pro bono statistical consulting
 
 ## Honors & Awards ##
-
----
 
 - Department of Commerce Gears of Government Award, NIST, Gaithersburg, MD,
   2019, for developing new maps of wind speeds for the US.
@@ -120,8 +117,6 @@ Bldg 222, Ste A263
   State University, Pittsburg, KS, 2005.
 
 ## Publications ##
-
----
 
 ### Refereed Journal Articles ###
 
@@ -278,7 +273,6 @@ Bldg 222, Ste A263
 
 ### Technical Reports ###
 
-
 - Weigand, J.M., Sadek, F., Thonstad, T., Marcu, S., Villegas, R., Phan, L.T.,
   and **Pintar, A.L.**, (2022) Structural Performance of Nuclear Power Plant Concrete
   Structures Affected by Alkali-Silica Reaction (ASR) Task 3: Assessing Cyclic
@@ -366,10 +360,7 @@ Bldg 222, Ste A263
 
 ## Presentations ##
 
----
-
 ### Invited ###
-
 
 - **Pintar, A.L.**, Statistical Engineering for Service Life Prediction of
   Polymers, 2020 DATAWorks conference, virtual, May 1, 2020.
@@ -503,8 +494,6 @@ Bldg 222, Ste A263
 
 ## Standard Reference Materials ##
 
-----
-
 Certification of the chemical properties and physical characteristics of
 Standard Reference Materials (SRMs) to be used for measurement assurance and
 calibration is an important part of NIST's mission. The certified or reference
@@ -555,8 +544,6 @@ approved by the Chief Statistician of the Statistical Engineering Division.
 - **SRM 131h** Refined Cast Iron.
 
 ## Teaching and Mentoring ##
-
----
 
 ### University Courses ###
 
@@ -665,8 +652,6 @@ approved by the Chief Statistician of the Statistical Engineering Division.
 
 ## Professional Service ##
 
----
-
 ### Editorial ###
 
 - Associate Editor, Transactions on Mathematical Software, *current*.
@@ -746,8 +731,6 @@ approved by the Chief Statistician of the Statistical Engineering Division.
 
 ## Software ##
 
----
-
 ### Released ###
 
 - **R Package: potMax** Estimate the Distribution of the Maximum of a
@@ -775,12 +758,10 @@ approved by the Chief Statistician of the Statistical Engineering Division.
 
 ## Computing Environments and Languages ##
 
----
-
 ### Substantial Experience ###
 
-R, C, Python, Jags, Stan, LaTeX
+R, Python, C, Julia, Jags, Stan, LaTeX
 
 ### Some Experience ###
 
-Julia, SAS, JMP, Minitab, Bash, Fortran, C++
+ SAS, JMP, Minitab, Bash, Fortran, C++

@@ -1,7 +1,19 @@
-% increase the size of the 
-\usepackage{sectsty}
-\subsectionfont{\Large}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern} % or another sans font package like helvet, tgheros, opensans
+\renewcommand{\familydefault}{\sfdefault}
 
-% so that the horizontal rule goes all the way across the page
-\let\oldrule=\rule
-\renewcommand{\rule}[1]{\oldrule{\linewidth}}
+\usepackage{titlesec}
+
+% Pulls the rule closer to \subsection with \vspace*{2pt}
+\titleformat{\subsection}
+  {\normalfont\Large\bfseries}
+  {\thesubsection}{1em}{}
+  [\vspace*{2pt}\titlerule]
+
+% Syntax: \titlespacing*{<cmd>}{<left>}{<before-sep>}{<after-sep>}
+\titlespacing*{\subsection}{0pt}{2.5ex plus 1ex minus .2ex}{0.5ex}
+
+% \titleformat*{\subsubsection}{\normalfont\large\bfseries}
+\titleformat{\subsubsection}
+  {\normalfont\large\bfseries}
+  {\thesubsubsection}{1em}{}
