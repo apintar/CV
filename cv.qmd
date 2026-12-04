@@ -4,7 +4,8 @@ linkcolor: blue    # Color for internal links (e.g., table of contents, cross-re
 urlcolor: blue      # Color for external URLs (use 'black' for plain text look)
 citecolor: black    # Color for citations
 format: 
-  html: default
+  html: 
+    format-links: false
   pdf: 
     include-in-header: tex_header.tex
     keep-tex: true
@@ -120,6 +121,10 @@ Bldg 222, Ste A263
 
 ### Refereed Journal Articles ###
 
+- Bose, R. **Pintar, A.L.**, Simiu, E., (2022) A Real Time Prediction
+  Methodology for Hurricane Evolution Using LSTM Recurrent Neural Networks.
+  *Neural Computing & Applications*, **34(20)**, 17491–-17505,
+  <https://doi.org/10.1007/s00521-022-07384-1>.
 - Elliott, L.C., **Pintar, A.L.**, Copeland, C.R., Renegar, T.B., Dixson, R.G.,
   Ilic, B.R., Verkouteren, R.M., and Stavis, S.M., (2022) Sub-picoliter
   Traceability of Microdroplet Gravimetry and Microscopy. *Analytical Chemistry*,
@@ -147,7 +152,7 @@ Bldg 222, Ste A263
 - Stoudt, S., **Pintar, A.L.**, and Possolo, A., (2021) Coverage Intervals.
   *Journal of Research of NIST*, **126**, <https://doi.org/10.6028/jres.126.004>.
 - Stoudt, S., **Pintar, A.L.**, and Possolo, A. (2021) Uncertainty Evaluations
-  from Small Datasets. *Metrologia*, **58**,
+  from Small Datasets. *Metrologia*, **58(1)**,
   <https://doi.org/10.1088/1681-7575/abd372>.
 - Jiang, J. **Pintar, A.L.**, Weigand, J.M., Main, J.A., and Sadek, F., (2019)
   Improved calculation method for insulation-based fire resistance of composite
