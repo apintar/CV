@@ -2,3 +2,9 @@ current_markdown_version
 cv.pdf
 .quarto
 cv.tex
+reverse_list_test.html
+reverse_list_test.pdf
+reverse_list_test.tex
+reverse_list_test.qmd
+tmp.txt
+reverse_list_test_files

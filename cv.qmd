@@ -3,18 +3,11 @@ colorlinks: true
 linkcolor: blue    # Color for internal links (e.g., table of contents, cross-refs)
 urlcolor: blue      # Color for external URLs (use 'black' for plain text look)
 citecolor: black    # Color for citations
+filters:
+  - reverse-list.lua
 format: 
   html: 
     format-links: false
-    include-in-header:
-      text: |
-        <style>
-        .reverselist p {
-          margin-left: 1.5em;
-          text-indent: -1.5em;
-          margin-bottom: 0.35em;
-        }
-        </style>
   pdf: 
     include-in-header: tex_header.tex
     keep-tex: true
@@ -132,147 +125,144 @@ Office: A263
 
 ### Refereed Journal Articles ###
 
-::: {.reverselist}
-
-**34**\. Bose, R. **Pintar, A.L.**, Simiu, E., (2022) A Real Time Prediction Methodology for Hurricane Evolution Using LSTM Recurrent Neural Networks. *Neural Computing & Applications*, **34(20)**, 17491–-17505, <https://doi.org/10.1007/s00521-022-07384-1>.  
-
-**33**\. Elliott, L.C., **Pintar, A.L.**, Copeland, C.R., Renegar, T.B., Dixson, R.G., Ilic, B.R., Verkouteren, R.M., and Stavis, S.M., (2022) Sub-picoliter Traceability of Microdroplet Gravimetry and Microscopy. *Analytical* *Chemistry*, **94(2)**, 678 -- 686,
-    *<https://doi.org/10.1021/acs.analchem.1c02640>.  
-
-**32**\. Nandi T.N., **Pintar A.L.**, and Simiu, E., (2022) Influence of Surface
-    Roughness Uncertainties on Design of Structures with Open and Suburban
-    Exposures. *ASCE-ASME Journal of Risk and Uncertainty in Engineering*
-    *Systems, Part A: Civil Engineering*, **8(1)**, 04021068,
-    <https://doi.org/10.1061/AJRUA6.0001191>.  
-**31**\. Weaver, J.S., **Pintar, A.L.**, Beauchamp, C., Joress, H., Moon, K.W., & Phan,
-    T.Q., (2021) Demonstration Of a Laser Powder Bed Fusion Combinatorial Sample
-    For High-Throughput Microstructure and Indentation Characterization.
-    *Materials & Design*, **209**, 109969,
-    <https://doi.org/10.1016/j.matdes.2021.109969>.  
-**30**\. Chao, Z., **Pintar, A.L.**, Weigand, J., Main, J.A., and Sadek, F., (2021)
-    Impact of Variability in Thermal Properties of SFRM on Steel Temperatures in
-    Fire. *Fire Safety Journal*, **123**, 103361,
-    <https://doi.org/10.1016/j.firesaf.2021.103361>.  
-**29**\. Kim, F.H., **Pintar, A.L.**, Obaton, A-F., Fox, J., Tarr, J., and Donmez, A.,
-    \ (2021) Merging Experiments And Computer Simulations In X-Ray Computed
-    Tomography Probability Of Detection Analysis Of Additive Manufacturing
-    Flaws. *NDT & E International*, **119**, 102416
-    <https://doi.org/10.1016/j.ndteint.2021.102416>.  
-**28**\. Fox, J.C. and **Pintar, A.L.**, (2021) Prediction of Extreme Value Areal
-    Parameters in Laser Powder Bed Fusion of Nickel Superalloy 625. *Surface*
-    *Topography: Metrology and Properties*, **9(2)**, 025033,
-    <https://doi.org/10.1088/2051-672X/ac0061>.  
-**27**\. Stoudt, S., **Pintar, A.L.**, and Possolo, A., (2021) Coverage Intervals.
-    *Journal of Research of the National Institute of Standards and Technology*,
-    ***126**, 126004, <https://doi.org/10.6028/jres.126.004>.  
-**26**\. Stoudt, S., **Pintar, A.L.**, and Possolo, A. (2021) Uncertainty Evaluations
-    from Small Datasets. *Metrologia*, **58(1)**, 015014,
-    <https://doi.org/10.1088/1681-7575/abd372>.  
-**25**\. Jiang, J. **Pintar, A.L.**, Weigand, J.M., Main, J.A., and Sadek, F., (2019)
-    Improved calculation method for insulation-based fire resistance of composite
-    slabs. *Fire Safety Journal*, **105**, 144--153,
-    <https://doi.org/10.1016/j.firesaf.2019.02.013>.  
-**24**\. Kim, F.H., **Pintar, A.L.**, Moylan, S.P., and Garboczi, E.J., (2019) The
-    Influence of X-ray Computed Tomography Acquisition Parameters on Image Quality
-    and Probability of Detection of Additive Manufacturing Defects.
-    *Journal of Manufacturing Science and Engineering*, **141(11)**,
-    <https://doi.org/10.1115/1.4044515>.  
-**23**\. Levine, Z.H., Blattner, T.J., Peskin, A.P., and **Pintar, A.L.**, (2019)
-    Scatter corrections in x-ray computed tomography: a physics-based analysis.
-    *Journal of Research of the National Institute of Standards and Technology*,
-    **124**, 1, <https://doi.org/10.6028/jres.124.013>.  
-**22**\. Duthinh, D., **Pintar, A.L.**, and Simiu, E., (2018) Influence of wind tunnel
-    test duration on wind load factors. *ASCE Journal of Structural Engineering*,
-    **44(11)**, <https://doi.org/10.1061/(ASCE)ST.1943-541X.0002202>.  
-**21**\. Levine, Z.H., Streater, R.H., Lieberson, A-M.R., **Pintar, A.L.**, Cooksey,
-    C.C., and Lemaillet, P., (2017) Algorithm for Rapid Determination of Optical
-    Scattering Parameters. *Optics Express*, **25(22)**, 26728 -- 26746,
-    <https://doi.org/10.1364/OE.25.026728>.  
-**20**\. Streater, R.H., Lieberson, A-M.R., **Pintar, A.L.**, and Levine, Z.H., (2017)
-    MCMLpar and MCSLinv: A Parallel Version of MCML and Inverse Monte Carlo
-    Algorithm to Calculate Optical Scattering Parameters.
-    *Journal of Research of the National Institute of Standards and*
-    *Technology*, **122**, 1, <https://doi.org/10.6028/jres.122.038>.  
-**19**\. Levine, Z.H., Chen-Mayer, H.H., Peskin, A.P., and **Pintar, A.L.** (2017)
-    Comparison of One-Dimensional and Volumetric Computed Tomography Measurements of
-    Injected-Water Phantoms. *Journal of Research NIST*, **122**, 1,
-    <https://doi.org/10.6028/jres.122.036>.  
-**18**\. Duthinh, D. **Pintar, A.L.**, Simiu, E., (2017) Estimating Peaks of
-    Stationary Random Processes: A Peaks-over-threshold Approach.
-    *ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems,*
-    *Part A: Civil Engineering*, **3(4)**,
-    <https://doi.org/10.1016/j.firesaf.2021.103361>.  
-**17**\. Possolo, A. and **Pintar, A.L.**, (2017) Plurality of Type A
-    Evaluations of Uncertainty. *Metrologia*, **54(5)**, 617--632.  
-**16**\. P&eacute;rez, D.L., Baker, P.J., **Pintar, A.L.**, Sun, J., 
-    Lin, N.J., and Lin-Gibson, S., (2017) Experimental and Statistical Methods
-    to Evaluate Antibacterial Activity of a Quaternary Pyridinium Salt
-    on Planktonic, Biofilm-forming, and Biofilm States. *Biofouling*,
-    **33(3)**, 222--234.  
-**15**\. Simiu, E., **Pintar, A.L.**, Duthinh, D. and Yeo D., (2017) Wind Load Factors
-    for use in the Wind Tunnel Procedure. *ASCE-ASME Journal of Risk and*
-    *Uncertainty in Engineering Systems, Part A: Civil Engineering*, **3(4)**,
-    04017007, <https://doi.org/10.1061/AJRUA6.0000910>.  
-**14**\. Schantz, M.M., Cleveland, D., Heckert, N.A., Kucklick, J.R., Leigh, S.D.,
-    Long, S.E., Lynch, J.M., Murphy, K.E., Olfaz, R., **Pintar, A.L.**, Porter,
-    B.J., Rabb, S.A., Vander-Pol, S.S., Wise, S.A., and Zeisler R.,  (2016)
-    Development of Two Fine Particulate Matter Standard Reference Materials
-    (<4$\mu$m and <10$\mu$m) for the Determination of Organic and Inorganic
-    Constituents. *Journal of Analytical and Bioanalytical Chemistry*,
-    **408(16)**, 4257 -- 4266.  
-**13**\. Levine, Z.H., **Pintar, A.L.**, Dobler, J.T., Blume, N., Braun, M., Zaccheo,
-    T.S., and Pernini, T.G.,  (2016) The Detection of Carbon Dioxide Leaks using
-    Quasi-tomographic Laser Absorption Spectroscopy Measurements in Variable Wind.
-    *Atmospheric Measurement Techniques*, **9(4)**, 1627--1636,
-    <https://www.atmos-meas-tech.net/9/1627/2016/amt-9-1627-2016.pdf>.  
-**12**\. Levine, Z.H. and **Pintar, A.L.**, (2015) A Fixed-memory Moving, Expanding
-    Window for Obtaining Scatter Corrections in X-Ray CT and Other Stochastic
-    Averages. *Computer Physics Communications*, **196**, 455--459.  
-**11**\. Levine, Z.H., Glebov, B.L., **Pintar, A. L.**, and Migdall, A.L., (2015)
-    Absolute calibration of a variable attenuator using few-photon pulses,
-    *Optics Express*, **23(12)**, 16372 -- 16382.  
-**10**\. Zhang, N.F., and **Pintar, A.L.**, (2015) Monitoring Process Variability for
-    Stationary Process Data. *Quality and Reliability Engineering International*,
-    **31(8)**, 1383--1396, <https://doi.org/10.1002/qre.1672>.  
-**9**\. Schantz, M.M., Eppe, G., Focant, J-F., Hamilton, C., Heckert, N.A. 
-   Heltsley, R.M., Hoover, D., Keller, J.M., Leigh, S.D.,
-   Patterson Jr., D.G., **Pintar, A.L.**, Sharpless, K.E., 
-   Sj&ouml;din, A., Turner, W.E., Vander-Pol, S.S., and Wise, S. A., (2013)
-   Milk and serum standard reference materials for monitoring organic
-   contaminants in human samples.  *Analytical and bioanalytical*
-   *chemistry*, **405(4)**, 1203 -- 1211.  
-**8**\. **Pintar, A.L.**, Anderson-Cook, C.M., Wu, H., (2013) Prediction-based
-   Model Selection for Bayesian Multiple Regression Models.  *Advances*
-   *and Applications in Statistics*, **32**, 83 -- 117.  
-**7**\. Levine, Z.H., **Pintar, A.L.**, Hagedorn, J.G., Fenimore, C.P., and
-   Heussel, C.P., (2012) Uncertainties in RECIST as a measure of volume
-   for lung nodules and liver tumors. *Medical physics*, **39(5)**, 2628
-   -- 2637.  
-**6**\. **Pintar, A.L.**, Anderson-Cook, C.M., and Wu, H., (2012) Model Selection
-   for Good Estimation and Prediction over a User-Specified Covariate
-   Distribution for Linear Models under the Frequentist
-   Paradigm. *Quality and Reliability Engineering International*,
-   **28(7)**, 767 -- 782.  
-**5**\. Robinson, T.J., **Pintar, A.L.**, Anderson-Cook, C.M., and
-   Hamada, M.S., (2012) A Bayesian Approach to the Analysis of Split-Plot
-   Combined and Product Arrays and Optimization in Robust Parameter
-   Design. *Journal of Quality Technology*, **44(4)**, 304 -- 320.  
-**4**\. **Pintar, A.L.**, Lu, L., Anderson-Cook, C.M., and Silver, G.L., 
-   \(2012\) Bayesian estimation of reliability for batches of high reliability
-   single-use parts. *Quality Engineering*, **24(4)**, 473 -- 485.  
-**3**\. White, C.C., Hunston, D.L., Tan, K.T., Filliben, J.J., **Pintar, A.L.**, and
-   Schueneman, G., (2012) A Systematic Approach to the Study of Accelerated
-   Weathering of Building Joint Sealants. *Journal of ASTM International*,
-   **9(5)**, 1 -- 17.  
-**2**\. Patterson, A.R., Baker, R.B., Madson, D. M., **Pintar, A.L.**, and
-   Opriessnig, T., (2011) Disinfection protocols reduce the amount of
-   porcine circovirus type 2 in contaminated 1: 61 scale model
-   livestock transport vehicles. *Journal of Swine Health and
-   Production*, **19(3)**, 156 -- 164.  
-**1**\. Hobbs, J., Fostvedt, L., **Pintar, A.L.**, Rockoff, D., Kim, E., and 
-   Griffiths, R., (2010) Fixed-cost vs. Fixed-risk post-election audits in
-   Iowa. *Chance*, **23(3)**, 13 -- 17.  
-  
+::: {.reverse}
+34. Bose, R. **Pintar, A.L.**, Simiu, E., (2022) A Real Time Prediction
+  Methodology for Hurricane Evolution Using LSTM Recurrent Neural Networks.
+  *Neural Computing & Applications*, **34(20)**, 17491–-17505,
+  <https://doi.org/10.1007/s00521-022-07384-1>.
+33. Elliott, L.C., **Pintar, A.L.**, Copeland, C.R., Renegar, T.B., Dixson,
+  R.G., Ilic, B.R., Verkouteren, R.M., and Stavis, S.M., (2022) Sub-picoliter
+  Traceability of Microdroplet Gravimetry and Microscopy. *Analytical*
+  *Chemistry*, **94(2)**, 678 -- 686,
+  <https://doi.org/10.1021/acs.analchem.1c02640>.
+32. Nandi T.N., **Pintar A.L.**, and Simiu, E., (2022) Influence of Surface
+  Roughness Uncertainties on Design of Structures with Open and Suburban
+  Exposures. *ASCE-ASME Journal of Risk and Uncertainty in Engineering*
+  *Systems, Part A: Civil Engineering*, **8(1)**, 04021068,
+  <https://doi.org/10.1061/AJRUA6.0001191>.
+31. Weaver, J.S., **Pintar, A.L.**, Beauchamp, C., Joress, H., Moon, K.W., &
+  Phan, T.Q., (2021) Demonstration Of a Laser Powder Bed Fusion Combinatorial
+  Sample For High-Throughput Microstructure and Indentation Characterization.
+  *Materials & Design*, **209**, 109969,
+  <https://doi.org/10.1016/j.matdes.2021.109969>.
+30. Chao, Z., **Pintar, A.L.**, Weigand, J., Main, J.A., and Sadek, F., (2021)
+  Impact of Variability in Thermal Properties of SFRM on Steel Temperatures in
+  Fire. *Fire Safety Journal*, **123**, 103361,
+  <https://doi.org/10.1016/j.firesaf.2021.103361>.
+29. Kim, F.H., **Pintar, A.L.**, Obaton, A-F., Fox, J., Tarr, J., and Donmez,
+  A., \ (2021) Merging Experiments And Computer Simulations In X-Ray Computed
+  Tomography Probability Of Detection Analysis Of Additive Manufacturing Flaws.
+  *NDT & E International*, **119**, 102416
+  <https://doi.org/10.1016/j.ndteint.2021.102416>.
+28. Fox, J.C. and **Pintar, A.L.**, (2021) Prediction of Extreme Value Areal
+  Parameters in Laser Powder Bed Fusion of Nickel Superalloy 625. *Surface*
+  *Topography: Metrology and Properties*, **9(2)**, 025033,
+  <https://doi.org/10.1088/2051-672X/ac0061>.
+27. Stoudt, S., **Pintar, A.L.**, and Possolo, A., (2021) Coverage Intervals.
+  *Journal of Research of the National Institute of Standards and Technology*,
+  **126**, 126004, <https://doi.org/10.6028/jres.126.004>.
+26. Stoudt, S., **Pintar, A.L.**, and Possolo, A. (2021) Uncertainty Evaluations
+  from Small Datasets. *Metrologia*, **58(1)**, 015014,
+  <https://doi.org/10.1088/1681-7575/abd372>.
+25. Jiang, J. **Pintar, A.L.**, Weigand, J.M., Main, J.A., and Sadek, F., (2019)
+  Improved calculation method for insulation-based fire resistance of composite
+  slabs. *Fire Safety Journal*, **105**, 144--153,
+  <https://doi.org/10.1016/j.firesaf.2019.02.013>.
+24. Kim, F.H., **Pintar, A.L.**, Moylan, S.P., and Garboczi, E.J., (2019) The
+  Influence of X-ray Computed Tomography Acquisition Parameters on Image Quality
+  and Probability of Detection of Additive Manufacturing Defects.
+  *Journal of Manufacturing Science and Engineering*, **141(11)**,
+  <https://doi.org/10.1115/1.4044515>.
+23. Levine, Z.H., Blattner, T.J., Peskin, A.P., and **Pintar, A.L.**, (2019)
+  Scatter corrections in x-ray computed tomography: a physics-based analysis.
+  *Journal of Research of the National Institute of Standards and Technology*,
+  **124**, 1, <https://doi.org/10.6028/jres.124.013>.
+22. Duthinh, D., **Pintar, A.L.**, and Simiu, E., (2018) Influence of wind
+  tunnel test duration on wind load factors. *ASCE Journal of Structural*
+  *Engineering*, **44(11)**, <https://doi.org/10.1061/(ASCE)ST.1943-541X.0002202>.
+21. Levine, Z.H., Streater, R.H., Lieberson, A-M.R., **Pintar, A.L.**, Cooksey,
+  C.C., and Lemaillet, P., (2017) Algorithm for Rapid Determination of Optical
+  Scattering Parameters. *Optics Express*, **25(22)**, 26728 -- 26746,
+  <https://doi.org/10.1364/OE.25.026728>.
+20. Streater, R.H., Lieberson, A-M.R., **Pintar, A.L.**, and Levine, Z.H.,
+  \(2017\) MCMLpar and MCSLinv: A Parallel Version of MCML and Inverse Monte Carlo
+  Algorithm to Calculate Optical Scattering Parameters. *Journal of Research of*
+  *the National Institute of Standards and Technology*, **122**, 1,
+  <https://doi.org/10.6028/jres.122.038>.
+19. Levine, Z.H., Chen-Mayer, H.H., Peskin, A.P., and **Pintar, A.L.** (2017)
+  Comparison of One-Dimensional and Volumetric Computed Tomography Measurements of
+  Injected-Water Phantoms. *Journal of Research NIST*, **122**, 1,
+  <https://doi.org/10.6028/jres.122.036>.
+18. Duthinh, D. **Pintar, A.L.**, Simiu, E., (2017) Estimating Peaks of
+  Stationary Random Processes: A Peaks-over-threshold Approach.
+  *ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil*
+  *Engineering*, **3(4)**, <https://doi.org/10.1016/j.firesaf.2021.103361>.
+17. Possolo, A. and **Pintar, A.L.**, (2017) Plurality of Type A Evaluations of
+  Uncertainty. *Metrologia*, **54(5)**, 617--632.
+16. P&eacute;rez, D.L., Baker, P.J., **Pintar, A.L.**, Sun, J., Lin, N.J., and
+  Lin-Gibson, S., (2017) Experimental and Statistical Methods to Evaluate
+  Antibacterial Activity of a Quaternary Pyridinium Salt on Planktonic,
+  Biofilm-forming, and Biofilm States. *Biofouling*,
+  **33(3)**, 222--234.
+15. Simiu, E., **Pintar, A.L.**, Duthinh, D. and Yeo D., (2017) Wind Load
+  Factors for use in the Wind Tunnel Procedure. *ASCE-ASME Journal of Risk and*
+  *Uncertainty in Engineering Systems, Part A: Civil Engineering*, **3(4)**,
+  04017007, <https://doi.org/10.1061/AJRUA6.0000910>.
+14. Schantz, M.M., Cleveland, D., Heckert, N.A., Kucklick, J.R., Leigh, S.D.,
+  Long, S.E., Lynch, J.M., Murphy, K.E., Olfaz, R., **Pintar, A.L.**, Porter,
+  B.J., Rabb, S.A., Vander-Pol, S.S., Wise, S.A., and Zeisler R.,  (2016)
+  Development of Two Fine Particulate Matter Standard Reference Materials
+  (<4$\mu$m and <10$\mu$m) for the Determination of Organic and Inorganic
+  Constituents. *Journal of Analytical and Bioanalytical Chemistry*,
+  **408(16)**, 4257 -- 4266.
+13. Levine, Z.H., **Pintar, A.L.**, Dobler, J.T., Blume, N., Braun, M., Zaccheo,
+  T.S., and Pernini, T.G.,  (2016) The Detection of Carbon Dioxide Leaks using
+  Quasi-tomographic Laser Absorption Spectroscopy Measurements in Variable Wind.
+  *Atmospheric Measurement Techniques*, **9(4)**, 1627--1636,
+  <https://www.atmos-meas-tech.net/9/1627/2016/amt-9-1627-2016.pdf>.
+12. Levine, Z.H. and **Pintar, A.L.**, (2015) A Fixed-memory Moving, Expanding
+  Window for Obtaining Scatter Corrections in X-Ray CT and Other Stochastic
+  Averages. *Computer Physics Communications*, **196**, 455--459.
+11. Levine, Z.H., Glebov, B.L., **Pintar, A. L.**, and Migdall, A.L., (2015)
+  Absolute calibration of a variable attenuator using few-photon pulses,
+  *Optics Express*, **23(12)**, 16372 -- 16382.
+10. Zhang, N.F., and **Pintar, A.L.**, (2015) Monitoring Process Variability for
+  Stationary Process Data. *Quality and Reliability Engineering International*,
+  **31(8)**, 1383--1396, <https://doi.org/10.1002/qre.1672>.
+9. Schantz, M.M., Eppe, G., Focant, J-F., Hamilton, C., Heckert, N.A.  Heltsley,
+  R.M., Hoover, D., Keller, J.M., Leigh, S.D., Patterson Jr., D.G., **Pintar,
+  A.L.**, Sharpless, K.E., Sj&ouml;din, A., Turner, W.E., Vander-Pol, S.S., and
+  Wise, S. A., (2013) Milk and serum standard reference materials for monitoring
+  organic contaminants in human samples.  *Analytical and bioanalytical*
+  *chemistry*, **405(4)**, 1203 -- 1211.
+8. **Pintar, A.L.**, Anderson-Cook, C.M., Wu, H., (2013) Prediction-based Model
+  Selection for Bayesian Multiple Regression Models.  *Advances*
+  *and Applications in Statistics*, **32**, 83 -- 117.
+7. Levine, Z.H., **Pintar, A.L.**, Hagedorn, J.G., Fenimore, C.P., and Heussel,
+  C.P., (2012) Uncertainties in RECIST as a measure of volume for lung nodules and
+  liver tumors. *Medical physics*, **39(5)**, 2628 -- 2637.
+6. **Pintar, A.L.**, Anderson-Cook, C.M., and Wu, H., (2012) Model Selection for
+  Good Estimation and Prediction over a User-Specified Covariate Distribution for
+  Linear Models under the Frequentist Paradigm. *Quality and Reliability*
+  *Engineering International*, **28(7)**, 767 -- 782.  
+5. Robinson, T.J., **Pintar, A.L.**, Anderson-Cook, C.M., and Hamada, M.S.,
+  \(2012\) A Bayesian Approach to the Analysis of Split-Plot Combined and Product
+  Arrays and Optimization in Robust Parameter Design. *Journal of Quality*
+  *Technology*, **44(4)**, 304 -- 320.
+4. **Pintar, A.L.**, Lu, L., Anderson-Cook, C.M., and Silver, G.L., \(2012\)
+  Bayesian estimation of reliability for batches of high reliability single-use
+  parts. *Quality Engineering*, **24(4)**, 473 -- 485.
+3. White, C.C., Hunston, D.L., Tan, K.T., Filliben, J.J., **Pintar, A.L.**, and
+  Schueneman, G., (2012) A Systematic Approach to the Study of Accelerated
+  Weathering of Building Joint Sealants. *Journal of ASTM International*,
+  **9(5)**, 1 -- 17.
+2. Patterson, A.R., Baker, R.B., Madson, D. M., **Pintar, A.L.**, and
+  Opriessnig, T., (2011) Disinfection protocols reduce the amount of porcine
+  circovirus type 2 in contaminated 1: 61 scale model livestock transport
+  vehicles. *Journal of Swine Health and Production*, **19(3)**, 156 -- 164.
+1. Hobbs, J., Fostvedt, L., **Pintar, A.L.**, Rockoff, D., Kim, E., and 
+  Griffiths, R., (2010) Fixed-cost vs. Fixed-risk post-election audits in Iowa.
+  *Chance*, **23(3)**, 13 -- 17.
 :::
 
 ### Refereed Book Chapters ###
