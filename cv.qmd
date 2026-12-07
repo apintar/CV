@@ -83,8 +83,8 @@ Office: A263
 
 ## Professional Experience ##
 
-- **Statistical Engineering Division, National Institute of Standards
-  & Technology (NIST)**, Gaithersburg, MD
+- **Statistical Engineering Division, National Institute of Standards**
+  **& Technology (NIST)**, Gaithersburg, MD
     - *2010 - present* Mathematical Statistician
 - **Department of Statistics, Iowa State University**, Ames, IA
     - *Spring 08, Fall 08, Spring 09, Fall 09, and Spring 10*
@@ -267,242 +267,255 @@ Office: A263
 
 ### Refereed Book Chapters ###
 
-- **Pintar, A.L.**, White, C., and Sung, L., (2020) Bayesian Hierarchical Models
-  for Service Life Prediction or Polymers in *Service Life Prediction of Polymers
-  and Coatings*, eds. C. C. White, M. E. Nichols, and J. E. Pickett, William
-  Andrew Publishing, 209-231,
+:::{.reverse}
+3. **Pintar, A.L.**, White, C., and Sung, L., (2020) Bayesian Hierarchical
+  Models for Service Life Prediction or Polymers in *Service Life Prediction of
+  Polymers and Coatings*, eds. C. C. White, M. E. Nichols, and J. E. Pickett,
+  William Andrew Publishing, 209-231,
   <https://doi.org/10.1016/B978-0-12-818367-0.00011-4>.
-- **Pintar, A.L.**, White, C.C., Hunston, D., and Filliben, J.J., (2017)
-  Predicting Field Degradation of Sealants Using Accelerated Tests
-  for the NIST Solar Sphere in *Service Life Prediction of Polymers
-  and Plastics Exposed to Outdoor Weathering*, eds. C. C. White,
-  K. M. White, and J. E. Pickett, Elsevier, Cambridge, MA, ISBN
-  \ 9780323497763.
-- **Pintar, A.L.**, and Lombardo, F.T., (2013) Mapping Return Values of
-  Extreme Wind Speeds in *Risk Assessment and Evaluation of
-  Predictions*, eds. Ting, M-L., Gail, M., Pfeiffer, R., Satten, G., 
-  Cai, T., and Gandy, A., Springer, New York, NY.
+2. **Pintar, A.L.**, White, C.C., Hunston, D., and Filliben, J.J., (2017)
+  Predicting Field Degradation of Sealants Using Accelerated Tests for the NIST
+  Solar Sphere in *Service Life Prediction of Polymers and Plastics Exposed to
+  Outdoor Weathering*, eds. C. C. White, K. M. White, and J. E. Pickett, Elsevier,
+  Cambridge, MA, ISBN 9780323497763.
+1. **Pintar, A.L.**, and Lombardo, F.T., (2013) Mapping Return Values of Extreme
+  Wind Speeds in *Risk Assessment and Evaluation of Predictions*, eds. Ting, M-L.,
+  Gail, M., Pfeiffer, R., Satten, G., Cai, T., and Gandy, A., Springer, New York,
+  NY.
+:::
 
 ### Technical Reports ###
 
-- Weigand, J.M., Sadek, F., Thonstad, T., Marcu, S., Villegas, R., Phan, L.T.,
-  and **Pintar, A.L.**, (2022) Structural Performance of Nuclear Power Plant Concrete
-  Structures Affected by Alkali-Silica Reaction (ASR) Task 3: Assessing Cyclic
-  Performance of ASR-Affected Concrete Shear Walls. *NIST Technical Note 2180*
-  <https://doi.org/10.6028/NIST.TN.2180>.
-- Bose, R., **Pintar, A.L.**, and Simiu, E. (2021) Forecasting the Evolution of
-  North Atlantic Hurricanes: A Deep Learning Approach. *NIST Technical Note
-  2167*, <https://doi.org/10.6028/NIST.TN.2167>.
-- Thonstad, T., Weigand, J.M., Sadek, F., Marcu, S., Barrett, T.J., Lew, H.S.,
+:::{.reverse}
+6. Weigand, J.M., Sadek, F., Thonstad, T., Marcu, S., Villegas, R., Phan, L.T.,
+  and **Pintar, A.L.**, (2022) Structural Performance of Nuclear Power Plant
+  Concrete Structures Affected by Alkali-Silica Reaction (ASR) Task 3: Assessing
+  Cyclic Performance of ASR-Affected Concrete Shear Walls. *NIST Technical Note*
+  *2180* <https://doi.org/10.6028/NIST.TN.2180>.
+5. Bose, R., **Pintar, A.L.**, and Simiu, E. (2021) Forecasting the Evolution of
+  North Atlantic Hurricanes: A Deep Learning Approach. *NIST Technical Note 2167*,
+  <https://doi.org/10.6028/NIST.TN.2167>.
+4. Thonstad, T., Weigand, J.M., Sadek, F., Marcu, S., Barrett, T.J., Lew, H.S.,
   Phan, L.T., and **Pintar, A.L.**, (2021) Structural Performance of Nuclear
-  PowerPlant Concrete Structures Affected by Alkali-Silica Reaction (ASR) Task
-  2: Assessing Bond and Anchorage of Reinforcing Bars in ASR-Affected Concrete.
+  PowerPlant Concrete Structures Affected by Alkali-Silica Reaction (ASR) Task 2:
+  Assessing Bond and Anchorage of Reinforcing Bars in ASR-Affected Concrete.
   *NIST Technical Note 2127* <https://doi.org/10.6028/NIST.TN.2127>.
-- Sadek, F., Thonstad, T., Marcu, S., Weigand, J.M., Barrett, T.J., Lew, H.S.,
+3. Sadek, F., Thonstad, T., Marcu, S., Weigand, J.M., Barrett, T.J., Lew, H.S.,
   Phan, L.T., and **Pintar, A.L.**, (2021) Structural Performance of Nuclear
   PowerPlant Concrete Structures Affected by Alkali-Silica Reaction (ASR) Task 1:
-  Assessing In-Situ Mechanical Properties of ASR-Affected Concrete. *NIST
-  Technical Note 2121* <https://doi.org/10.6028/NIST.TN.2121>
-- **Pintar, A.L.**, Simiu, E., Lombardo, F.T., and Levitan, M., (2015) Maps of
+  Assessing In-Situ Mechanical Properties of ASR-Affected Concrete. *NIST*
+  *Technical Note 2121* <https://doi.org/10.6028/NIST.TN.2121>.
+2. **Pintar, A.L.**, Simiu, E., Lombardo, F.T., and Levitan, M., (2015) Maps of
   Non-tornadic Wind Speeds With Specified Mean Recurrence Intervals for the
   Contiguous United States Using a Two-dimensional Poisson Process Extreme Value
   Model and Local Regression. *NIST Special Publication 500-301*,
-  <http://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.500-301.pdf>
-- Zarr, R.R., and **Pintar, A.L.**, (2012) SRM 1453, ExpandedM. 
-  Polystyrene Board, for Thermal Conductivity from 281 K to 313
-  K. *NIST Special Publication 260-175*,
+  <http://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.500-301.pdf>.
+1. Zarr, R.R., and **Pintar, A.L.**, (2012) SRM 1453, ExpandedM.  Polystyrene
+  Board, for Thermal Conductivity from 281 K to 313 K. *NIST Special Publication*
+  *260-175*,
   <https://www.nist.gov/sites/default/files/documents/srm/SP260-175-2.pdf>.
+:::
 
 ### Unrefereed Book Chapters ###
 
-- Lombardo, F.T., **Pintar, A.L.**, Possolo, A., Simiu, E., and Yeo, D., 
+1. Lombardo, F.T., **Pintar, A.L.**, Possolo, A., Simiu, E., and Yeo, D., 
   \(2013\) Meteorological Extremes. *Encyclopedia of Environmetrics*,
   **4**.
 
 ### Unrefereed Conference Proceedings ###
 
-- Lemaillet, P., Cooksey, C.C., Levine, Z.H., **Pintar, A.L.**, 
-  Hwang, J., and Allen, D.W., (2016) National Institute of Standards and
-  Technology measurement service of the optical properties of
-  biomedical phantoms: current status. *Proc. SPIE 9700, Design and
-  Quality for Biomedical Technologies IX, 970002*
-  [doi:10.1117/12.2214569](http://dx.doi.org/10.1117/12.2214569).
-- Zhang, N.F., and **Pintar, A.L.**, (2014) SPC Charts for
-  Detecting Shifts in Variance with Autocorrelated Data, American
-  Statistical Association, 2013, Proceedings of the Joint Statistical
-  Meetings, Section on Quality and Productivity, 467 - 476.
--  Levine, Z.H., Chen-Mayer, H.H., **Pintar, A.L.**, and Sawyer, D.S., 
-  \(2013\) Standard Reference Materials for Medical CT. *Imaging and
-  Applied Optics*, OSA Technical Digest (online) (Optical Society of
-  America), paper
-  QW1G.3. [http://www.opticsinfobase.org/abstract.cfm?URI=QMI-2013-QW1G.3](http://www.opticsinfobase.org/abstract.cfm?URI=QMI-2013-QW1G.3).
-- **Pintar, A.L.**, Possolo, A., and Zhang, N.F., (2013) Statistical
-  Methods for Change-point Detection in Surface Temperature Records.
-  *TEMPERATURE: ITS MEASUREMENT AND CONTROL IN SCIENCE AND INDUSTRY,
-  VOLUME 8: Proceedings of the Ninth International Temperature
-  Symposium*, **1552**, AIP Publishing.
-- **Pintar, A.L.**, Possolo, A., and Zhang, N.F., (2013) Regional
-  Homogenization of Surface Temperature Records Using Robust
-  Statistical Methods.  *TEMPERATURE: ITS MEASUREMENT AND CONTROL IN
-  SCIENCE AND INDUSTRY, VOLUME 8: Proceedings of the Ninth
-  International Temperature Symposium*, **1552**, AIP Publishing.
-- **Pintar, A.L.** and Jayawardhana, A.A., (2006) A Simulation Study to
-  Test the Accuracy of Using Maximum Likelihood Predictive Density in
-  Quality Control Assuming the Power Rule Model and the Exponential
-  Distribution, American Statistical Association, 2005, Proceedings of
-  the Joint Statistical Meetings, Section on Quality and Productivity,
-  1848 - 1853.
+:::{.reverse}
+6. Lemaillet, P., Cooksey, C.C., Levine, Z.H., **Pintar, A.L.**, Hwang, J., and
+  Allen, D.W., (2016) National Institute of Standards and Technology measurement
+  service of the optical properties of biomedical phantoms: current status. 
+  *Proceedings of SPIE -- the International Society for Optical Engineering*,
+  **9700**, 970002.
+  <http://dx.doi.org/10.1117/12.2214569>.
+5. Zhang, N.F. and **Pintar, A.L.**, (2014) SPC Charts for Detecting Shifts in
+  Variance with Autocorrelated Data. *Proceedings of the Joint Statistical*
+  *Meetings*, ASA Section on Quality and Productivity, 467 -- 476.
+4. Levine, Z.H., Chen-Mayer, H.H., **Pintar, A.L.**, and Sawyer, D.S., \(2013\)
+  Standard Reference Materials for Medical CT. *Imaging and Applied Optics*, OSA
+  Technical Digest (online) (Optical Society of America), paper QW1G.3.
+  <http://www.opticsinfobase.org/abstract.cfm?URI=QMI-2013-QW1G.3>.
+3. **Pintar, A.L.**, Possolo, A., and Zhang, N.F., (2013) Statistical Methods
+  for Change-point Detection in Surface Temperature Records.
+  *TEMPERATURE: ITS MEASUREMENT AND CONTROL IN SCIENCE AND INDUSTRY,*
+  *VOLUME 8: Proceedings of the Ninth International Temperature Symposium*,
+  **1552**, AIP Publishing.
+2. **Pintar, A.L.**, Possolo, A., and Zhang, N.F., (2013) Regional
+  Homogenization of Surface Temperature Records Using Robust Statistical Methods.
+  *TEMPERATURE: ITS MEASUREMENT AND CONTROL IN SCIENCE AND INDUSTRY, VOLUME 8:*
+  *Proceedings of the Ninth International Temperature Symposium*, **1552**, AIP
+  Publishing.
+1. **Pintar, A.L.** and Jayawardhana, A.A., (2006) A Simulation Study to Test
+  the Accuracy of Using Maximum Likelihood Predictive Density in Quality Control
+  Assuming the Power Rule Model and the Exponential Distribution, American
+  Statistical Association, 2005, Proceedings of the Joint Statistical Meetings,
+  Section on Quality and Productivity, 1848 -- 1853.
+:::
 
 ### Statistics Digest: The Newsletter of the ASQ Statistics Division ###
 
-- **Pintar, A.L.**, (Feb. 2016) Message from the Past Chair of the ASQ
-  Statistics Division: Bias Corrected and Accelerated Bootstrap
-  Confidence Intervals.
-- **Pintar, A.L.**, (Oct. 2015) Message from the Chair of the ASQ
-  Statistics Division.
-- **Pintar, A.L.**, (June 2015) Message from the Chair of the ASQ
-  Statistics Division.
-- **Pintar, A.L.**, (Feb. 2015) Message from the Chair of the ASQ
-  Statistics Division.
+:::{.reverse}
+4. **Pintar, A.L.**, (Feb. 2016) Message from the Past Chair of the ASQ
+  Statistics Division: Bias Corrected and Accelerated Bootstrap Confidence
+  Intervals.
+3. **Pintar, A.L.**, (Oct. 2015) Message from the Chair of the ASQ Statistics
+  Division.
+2. **Pintar, A.L.**, (June 2015) Message from the Chair of the ASQ Statistics
+  Division.
+1. **Pintar, A.L.**, (Feb. 2015) Message from the Chair of the ASQ Statistics
+  Division.
+:::
 
 ### Blog Posts ###
 
-- **Pintar, A.L.**, One Statistical Paradigm to Rule Them All?,
+1. **Pintar, A.L.**, One Statistical Paradigm to Rule Them All?,
 <https://www.nist.gov/blogs/taking-measure/one-statistical-paradigm-rule-them-all>
 
 ## Presentations ##
 
 ### Invited ###
 
-- **Pintar, A.L.**, Statistical Engineering for Service Life Prediction of
+:::{.reverse}
+20. **Pintar, A.L.**, Statistical Engineering for Service Life Prediction of
   Polymers, 2020 DATAWorks conference, virtual, May 1, 2020.
-- **Pintar, A.L.**, Threshold Averaging With Peaks Over Threshold Extreme Value
-  Models for Wind Tunnel Tests, Mathematics Department seminar, University of
-  Maryland, College Park, MD, November 14, 2019.
-- **Pintar, A.L.** White, C.C, Hunston, D.L., and Filliben, J.J, Hierarchical
+19. **Pintar, A.L.**, Threshold Averaging With Peaks Over Threshold Extreme
+  Value Models for Wind Tunnel Tests, Mathematics Department seminar, University
+  of Maryland, College Park, MD, November 14, 2019.
+18. **Pintar, A.L.** White, C.C, Hunston, D.L., and Filliben, J.J, Hierarchical
   Bayesian Models for Sealant Data from the NIST Solar Sphere, Service Life
-  Prediction of Polymeric Materials: Reaching New Heights, Boulder, CO, March
-  22, 2018.
-- **Pintar, A.L.**, Statistical Model Uncertainty in Measurements: Three
+  Prediction of Polymeric Materials: Reaching New Heights, Boulder, CO, March 22,
+  2018.
+17. **Pintar, A.L.**, Statistical Model Uncertainty in Measurements: Three
   Examples, Fall Technical Conference, Philadelphia, PA, October 5, 2017.
-- **Pintar, A.L.**, Duthinh, D., and Simiu, E., Estimating the Distribution of
+16. **Pintar, A.L.**, Duthinh, D., and Simiu, E., Estimating the Distribution of
   an Extremum Using a Peaks-over-threshold Model and Monte Carlo Simulation, 2017
   Test Science Workshop, Springfield, VA, April 5, 2017.
-- **Pintar, A.L.**, Duthinh, D., and Simiu, E., Estimating the Distribution of
+15. **Pintar, A.L.**, Duthinh, D., and Simiu, E., Estimating the Distribution of
   the Peak Pressure Exerted on a Scale Model of a Structure in a Wind Tunnel, 2016
   Fall Technical Conference, Minneapolis, MN, October 6, 2016.
-- **Pintar, A.L.** Statistics at the National Institute of Standards and
+14. **Pintar, A.L.** Statistics at the National Institute of Standards and
   Technology, Second Congreso Internacional de Calidad y Estadistica Aplicada
   (CICEA-II), Lima, Peru, July 22, 2016.
-- **Pintar, A.L.** Bayesian Adaptive Design for Conformance Testing with
+13. **Pintar, A.L.** Bayesian Adaptive Design for Conformance Testing with
   Bernoulli Trials, Rigorous Test and Evaluation for Defense, Aerospace, and
   National Security Workshop on, Crystal City, VA, April 13, 2016.
-- **Pintar, A.L.** White, C., and Hunston, D., Predicting Field Degradation of
+12. **Pintar, A.L.** White, C., and Hunston, D., Predicting Field Degradation of
   Sealants Using Accelerated Tests from the NIST Solar Sphere, Service Live
-  Prediction of Polymeric Materials Conference, Santa Fe, NM, March 24,
-  \ 2016.
-- **Pintar, A.L.**, Lopez-P&eacute;rez, D., and Lin, N., Estimating
-  Properties of Antimicrobial Agents Using Statistical Techniques for
-  Data that are Interval Censored and Correlated, 2015 Fall
-  Technical Conference, Houston, TX, October 8, 2015.
-- **Pintar, A.L.** and Simiu, E., Development of Extreme Non-hurricane
-  Wind Speed Maps for Structural Design from Meteorological Station
-  Measurements in the Contiguous United States, 2014 Fall Technical
-  Conference, Richmond, VA, October 3, 2014.
-- **Pintar, A.L.** and Simiu, E., A Two Stage Approach to Mapping
-  Extreme Non-hurricane Wind Speed over the Contiguous United States,
-  European network of business and industrial statisticians
-  conference, Linz, Austria, September 23, 2014.
-- **Pintar, A.L.** and Wang, D., Errors in Variables and Ridge Regression for
+  Prediction of Polymeric Materials Conference, Santa Fe, NM, March 24, 2016.
+11. **Pintar, A.L.**, Lopez-P&eacute;rez, D., and Lin, N., Estimating Properties
+  of Antimicrobial Agents Using Statistical Techniques for Data that are Interval
+  Censored and Correlated, 2015 Fall Technical Conference, Houston, TX, October 8,
+  2015.
+10. **Pintar, A.L.** and Simiu, E., Development of Extreme Non-hurricane Wind
+  Speed Maps for Structural Design from Meteorological Station Measurements in the
+  Contiguous United States, 2014 Fall Technical Conference, Richmond, VA, October
+  3, 2014.
+9. **Pintar, A.L.** and Simiu, E., A Two Stage Approach to Mapping Extreme
+  Non-hurricane Wind Speed over the Contiguous United States, European network of
+  business and industrial statisticians conference, Linz, Austria, September 23,
+  2014.
+8. **Pintar, A.L.** and Wang, D., Errors in Variables and Ridge Regression for
   Structural Data from Synthesized Amorphous Calcium Phosphate, the Joint Research
   Conference, Seattle, WA, June 26, 2014.
-- **Pintar, A.L.**, Toman, B., Leber, D., and Guthrie, W., Bayesian Adaptive
+7. **Pintar, A.L.**, Toman, B., Leber, D., and Guthrie, W., Bayesian Adaptive
   Designs for Testing System Effectiveness, at the Quality and Productivity
   Research Conference, Niskayuna, NY, June 5, 2013.
-- **Pintar, A.L.**, Robinson, T.J., Anderson-Cook, C.M., and Hamada, M.S., A
+6. **Pintar, A.L.**, Robinson, T.J., Anderson-Cook, C.M., and Hamada, M.S., A
   Bayesian Approach to the Analysis of Split-Plot Product Arrays and Prediction in
-  Robust Parameter Design, 2012 Joint Statistical Meetings, San Diego, CA,
-  August 1, 2012.
-- **Pintar, A.L.**, Possolo, A., and Zhang, N.F., Statistical Methods for
+  Robust Parameter Design, 2012 Joint Statistical Meetings, San Diego, CA, August
+  1, 2012.
+5. **Pintar, A.L.**, Possolo, A., and Zhang, N.F., Statistical Methods for
   Change-Point Detection in Surface Temperature Records, International Temperature
   Symposium 9, Anaheim, CA, March 21, 2012.
-- **Pintar, A.L.**, Mapping Return Values of Extreme Wind Gusts, the Conference
+4. **Pintar, A.L.**, Mapping Return Values of Extreme Wind Gusts, the Conference
   on Risk Assessment, College Park, MD, October 13, 2011.
-- **Pintar, A.L.**, Anderson-Cook, C.M., and Wu, H., Bayesian Model Selection
+3. **Pintar, A.L.**, Anderson-Cook, C.M., and Wu, H., Bayesian Model Selection
   for Prediction of Future Reliability Using a Generalized Linear Model, the
   Quality and Productivity Research Conference, Roanoke, VA, June, 2011.
-- **Pintar, A.L.**, Anderson-Cook, C.M., and Wu, H., Prediction
-  Emphasized Covariate Selection for Generalized Linear Models, 2009
-  Fall Technical Conference, Indianapolis, IN, October, 2009.
-- **Pintar, A.L.**, Anderson-Cook, C.M., and Wu, H., Mean Squared Error in Model
-  Selection, the Quality and Productivity Research Conference, Yorktown Heights,
-  NY, June, 2009.
+2. **Pintar, A.L.**, Anderson-Cook, C.M., and Wu, H., Prediction Emphasized
+  Covariate Selection for Generalized Linear Models, 2009 Fall Technical
+  Conference, Indianapolis, IN, October, 2009.
+1. **Pintar, A.L.**, Anderson-Cook, C.M., and Wu, H., Mean Squared Error in
+  Model Selection, the Quality and Productivity Research Conference, Yorktown
+  Heights, NY, June, 2009.
+:::
 
 ### Discussion ###
 
-- **Pintar, A.L.** The Need and Methods for Routine Inclusion of Model
+1. **Pintar, A.L.** The Need and Methods for Routine Inclusion of Model
   Uncertainty in Statistical Results, 2017 Joint Statistical Meetings, Baltimore,
   MD, July, 2017.
 
 ### NIST Seminar ###
 
-- **Pintar, A.L.**, Threshold Averaging With Peaks Over Threshold Extreme Value
+:::{.reverse}
+4. **Pintar, A.L.**, Threshold Averaging With Peaks Over Threshold Extreme Value
   Models for Wind Tunnel Tests, Gaithersburg, MD, March 11, 2020.
-- **Pintar, A.L.**, Hierarchical Bayesian Models for Accelerated Degradation
+3. **Pintar, A.L.**, Hierarchical Bayesian Models for Accelerated Degradation
   Tests of Polymers, Gaithersburg, MD, September 20, 2019.
-- **Pintar, A.L.**, Maps of Extreme Wind Speeds, Gaithersburg, MD, April, 2014. 
-- **Pintar, A.L.** and Toman, B., An R Package for Bayesian Group Sequential
+2. **Pintar, A.L.**, Maps of Extreme Wind Speeds, Gaithersburg, MD, April, 2014. 
+1. **Pintar, A.L.** and Toman, B., An R Package for Bayesian Group Sequential
   Design for Binomial Experiments, during Gaithersburg, MD, May, 2013.
+:::
 
 ### Contributed Presentations ###
 
-- **Pintar, A.L.**, Anderson-Cook, C.M., and Wu, H., Selecting Linear
-  Models Under the Bayesian Paradigm With Focus on Good Prediction
-  Over a User-Specified Distribution on the Covariate Space, 2011
-  Joint Statistical Meetings, Miami Beach, FL, August, 2011.
-- **Pintar, A.L.**, Anderson-Cook, C.M., and Wu, H., Prediction-Based Model
+:::{.reverse}
+4. **Pintar, A.L.**, Anderson-Cook, C.M., and Wu, H., Selecting Linear Models
+  Under the Bayesian Paradigm With Focus on Good Prediction Over a User-Specified
+  Distribution on the Covariate Space, 2011 Joint Statistical Meetings, Miami
+  Beach, FL, August, 2011.
+3. **Pintar, A.L.**, Anderson-Cook, C.M., and Wu, H., Prediction-Based Model
   Selection, 2009 Joint Statistical Meetings, Washington DC, August, 2009.
-- **Pintar, A.L.** and Maitra, R., Ordering the Works of Plato, 2007 Spring
+2. **Pintar, A.L.** and Maitra, R., Ordering the Works of Plato, 2007 Spring
   Research Conference Ames, IA, May, 2007.
-- **Pintar, A.L.** and Jayawardhana, A.A., A Simulation Study to Test the
+1. **Pintar, A.L.** and Jayawardhana, A.A., A Simulation Study to Test the
   Accuracy of Using Maximum Likelihood Predictive Density in Quality Control
   Assuming the Power Rule Model and the Exponential Distribution, 2005 Joint
   Statistical Meetings, Minneapolis, MN, August, 2005.
+:::
 
 ### Contributed Posters ###
 
-- **Pintar, A.L.**, Levine, Z.H., Yoon, H.W., and Maxwell, S.E., Linearity
+:::{.reverse}
+9. **Pintar, A.L.**, Levine, Z.H., Yoon, H.W., and Maxwell, S.E., Linearity
   Characterization and Uncertainty Quantification for Spectroradiometers, ITL
   Science Day, virtual, October 28, 2021.
-- **Pintar, A.L.**, Threshold Averaging for Peaks-Over-Threshold Extreme Value
+8. **Pintar, A.L.**, Threshold Averaging for Peaks-Over-Threshold Extreme Value
   Analysis of Wind Tunnel Data, ITL Science Day, virtual, October 29, 2020.
-- **Pintar, A.L.**, Threshold Averaging for Peaks-Over-Threshold Extreme Value
+7. **Pintar, A.L.**, Threshold Averaging for Peaks-Over-Threshold Extreme Value
   Analysis of Wind Tunnel Data, 2020 Joint Statistical Meetings, virtual, August
   4, 2020.
-- **Pintar, A.L.**, White, C., and Sung, L., Bayesian Hierarchical Models for
+6. **Pintar, A.L.**, White, C., and Sung, L., Bayesian Hierarchical Models for
   Accelerated Degradation Tests of Polymers, ITL Science Day, Gaithersburg, MD,
   November 6, 2019.
-- **Pintar, A.L.**, Jiang, J., Sadek, F., Main, J., and Weigand, J., Improved
+5. **Pintar, A.L.**, Jiang, J., Sadek, F., Main, J., and Weigand, J., Improved
   Calculation of Fire Resistance for Composite Concrete Slabs with Sequential
   Experimentation, Quality and Productivity Research Conference, American
   University, Washington, DC, June 11, 2019.
-- Blattner, T., Garboczi, E., Holmgren, A., Levine, Z., Peskin, A., **Pintar,
-  A.L.**, Scatter Corrections in X-ray Computed Tomography: Fundamental Limits and
+4. Blattner, T., Garboczi, E., Holmgren, A., Levine, Z., Peskin, A., **Pintar,**
+  **A.L.**, Scatter Corrections in X-ray Computed Tomography: Fundamental Limits and
   Rapid Algorithms, ITL Science Day, Gaithersburg, MD, November 1, 2018.
-- **Pintar, A.L.**, Incorporating Statistical Model Uncertainty by Continuous
+3. **Pintar, A.L.**, Incorporating Statistical Model Uncertainty by Continuous
   Model Expansion, ITL Science Day, Gaithersburg, MD, November 2, 2017.
-- **Pintar, A.L.**, P&eacute;rez, D.L., Lin, N.J., and Lin-Gibson, S., 
+2. **Pintar, A.L.**, P&eacute;rez, D.L., Lin, N.J., and Lin-Gibson, S., 
   Statistical Methods for Quantifying Antimicrobial Properties of Quaternary
   Pyridinium Salts, ITL Science Day, Gaithersburg, MD, 2016.
-- **Pintar, A.L.** and Lombardo, F.T., Mapping Return Values of Extreme Wind
+1. **Pintar, A.L.** and Lombardo, F.T., Mapping Return Values of Extreme Wind
   Speeds, ITL Science Day, Gaithersburg, MD, 2012.
+:::
 
 ### Webinars
 
-- **Pintar, A.L.**, An Introduction to ANOVA, ASQ Statistics Division, January
+:::{.reverse}
+2. **Pintar, A.L.**, An Introduction to ANOVA, ASQ Statistics Division, January
   16, 2018.
-- **Pintar, A.L.**, ANOVA as Model Comparisons, ASQ Blue Ridge Section, May 16,
+1. **Pintar, A.L.**, ANOVA as Model Comparisons, ASQ Blue Ridge Section, May 16,
   2018.
+:::
 
 ## Standard Reference Materials ##
 
@@ -510,61 +523,65 @@ Certification of the chemical properties and physical characteristics of
 Standard Reference Materials (SRMs) to be used for measurement assurance and
 calibration is an important part of NIST's mission. The certified or reference
 values included on an SRM certificate establish the official values of the
-relevant quantities (e.g. the pH or the mass fraction of sulfur in a material)
-on the basis of an extensive and often complex experiment designed and analyzed
-at NIST by a statistician in collaboration with a team of highly-qualified
-scientists or engineers.
+relevant quantities (e.g. the the mass fraction of sulfur in a portion of ground
+coal) on the basis of an extensive and often complex experiment designed and
+analyzed at NIST by a statistician in collaboration with a team of
+highly-qualified scientists or engineers.
 
 See this website for more information about SRMs
-[http://www.nist.gov/srm/index.cfm](http://www.nist.gov/srm/index.cfm).
+<http://www.nist.gov/srm/index.cfm>
 
 A NIST Mathematical Statistician must write an accompanying report of analysis
 for each SRM that they work on, for internal use, and to be reviewed and
-approved by the Chief Statistician of the Statistical Engineering Division.
+approved by the Chief Statistician of the Statistical Engineering Division. SRMs
+are now also often accompanied by a published technical report, which are listed
+in the *Technical Reports* section above.
 
-- **SRM C2415a** Battery Lead (UNS 52770)
-- **SRM 2910b** Hydroxyapatite
-- **SRM 2787** Fine Particulate Matter (less than 10 micrometers)
-- **SRM 2786** Fine Particulate Matter (less than 4 micrometers)
-- **SRM 2780a** Hard Rock Mine Waste
-- **SRM 2779** Gulf of Mexico Crude Oil
-- **SRM 2777** Weathered Gulf of Mexico Crude
-- **SRM 2718a** Green Petroleum Coke
-- **SRM 2685c** Bituminous Coal (Nominal Mass Fraction 5% Sulfur)
-- **SRM 2684c** Bituminous Coal (Nominal Mass Fraction 3% Sulfur)
-- **SRM 2683c** Bituminous Coal (Nominal Mass Fraction 2 % Sulfur)
-- **SRM 2682c** Subbituminous Coal (Nominal Mass Fraction 0.5% Sulfur)
-- **SRM 2454a** Hydrogen in Titanium Alloy (Nominal Mass Fraction 215 mg/kg H)
-- **SRM 2453a** Hydrogen in Titanium Alloy (Nominal Mass Fraction 125 mg/kg H)
-- **SRM 2452** Hydrogen in Titanium Alloy (Nominal Mass Fraction 60 mg/kg H)
-- **SRM 2088** Density Standard for Medical Computed Tomography
-- **SRM 2087** Dimensional Standard for Medical Computed Tomography
-- **SRM 1991** Mixed Coal Tar/Petroleum Extract in Methylene Chloride
-- **SRM 1974c** Organics in Mussel Tissue (*Mytilus edulis*)
-- **SRM 1957** Organic Contaminants in Non-Fortified Human Serum
-- **SRM 1635a** Trace Elements in Coal (Subbituminous)
-- **SRM 1633c** Trace Elements in Coal Fly Ash
-- **SRM 1632e** Trace Elements in Coal (Bituminous)
-- **SRM 1584** Priority Pollutant Phenols in Methanol
-- **SRM 1582** Petroleum Crude Oil
-- **SRM 1580** Organics in Shale Oil
-- **SRM 1453** Thermal Conductivity -- Expanded Polystyrene Board
-- **SRM 1412a** Multicomponent Glass
-- **SRM 1085c** Wear Metals in Lubricating Oil
-- **SRM 612** Trace Elements in Glass.
-- **SRM 610** Trace Elements in Glass.
-- **SRM 131h** Refined Cast Iron.
+:::{.reverse}
+32. **SRM C2415a** Battery Lead (UNS 52770)
+31. **SRM 2910b** Hydroxyapatite
+30. **SRM 2787** Fine Particulate Matter (less than 10 micrometers)
+29. **SRM 2786** Fine Particulate Matter (less than 4 micrometers)
+28. **SRM 2780a** Hard Rock Mine Waste
+27. **SRM 2779** Gulf of Mexico Crude Oil
+26. **SRM 2777** Weathered Gulf of Mexico Crude
+25. **SRM 2718a** Green Petroleum Coke
+24. **SRM 2685c** Bituminous Coal (Nominal Mass Fraction 5% Sulfur)
+23. **SRM 2684c** Bituminous Coal (Nominal Mass Fraction 3% Sulfur)
+22. **SRM 2683c** Bituminous Coal (Nominal Mass Fraction 2 % Sulfur)
+21. **SRM 2682c** Subbituminous Coal (Nominal Mass Fraction 0.5% Sulfur)
+20. **SRM 2454a** Hydrogen in Titanium Alloy (Nominal Mass Fraction 215 mg/kg H)
+19. **SRM 2453a** Hydrogen in Titanium Alloy (Nominal Mass Fraction 125 mg/kg H)
+18. **SRM 2452** Hydrogen in Titanium Alloy (Nominal Mass Fraction 60 mg/kg H)
+17. **SRM 2088** Density Standard for Medical Computed Tomography
+16. **SRM 2087** Dimensional Standard for Medical Computed Tomography
+15. **SRM 1991** Mixed Coal Tar/Petroleum Extract in Methylene Chloride
+14. **SRM 1974c** Organics in Mussel Tissue (*Mytilus edulis*)
+13. **SRM 1957** Organic Contaminants in Non-Fortified Human Serum
+12. **SRM 1635a** Trace Elements in Coal (Subbituminous)
+11. **SRM 1633c** Trace Elements in Coal Fly Ash
+10. **SRM 1632e** Trace Elements in Coal (Bituminous)
+9. **SRM 1584** Priority Pollutant Phenols in Methanol
+8. **SRM 1582** Petroleum Crude Oil
+7.  **SRM 1580** Organics in Shale Oil
+6. **SRM 1453** Thermal Conductivity -- Expanded Polystyrene Board
+5. **SRM 1412a** Multicomponent Glass
+4. **SRM 1085c** Wear Metals in Lubricating Oil
+3. **SRM 612** Trace Elements in Glass.
+2. **SRM 610** Trace Elements in Glass.
+1. **SRM 131h** Refined Cast Iron.
+:::
 
 ## Teaching and Mentoring ##
 
 ### University Courses ###
 
 - **EMAP 502** *co-instructor*, Georgetown University (Fall 18, Fall 19, Fall
-  20, Fall 21).
+  20, Fall 21, Fall 22, Fall 23, Fall 24, Fall 25).
 - **STAT 543 Probability and Statistics II** *Teaching Assistant*,
   Iowa State University (Spring 09).
-- **STAT 542 Theory of Probability and Statistics** *Teaching
-  Assistant*, Iowa State University (Fall 07, Fall 08).
+- **STAT 542 Theory of Probability and Statistics** *Teaching*
+  *Assistant*, Iowa State University (Fall 07, Fall 08).
 - **STAT 104 Introduction to Statistics** *Course Instructor*, Iowa
   State University (Spring 07, Fall 06, Summer 06, Spring 06, Fall 05,
   Summer 05).
@@ -604,9 +621,21 @@ approved by the Chief Statistician of the Statistical Engineering Division.
 - **Pintar, A.L.**, R Introduction: Lesson One, NIST, Gaithersburg, MD, February
   14 and June 18, 2018.
 
-### Summer Undergraduate Research Fellowship (SURF)###
+### Professional Research Experience Program (PREP) ###
 
-- K. Sadek (2020) Designing Experiments to Estimate the Non-linear Response of a
+- Mohamed E. Salem
+- Suzanne Thornton
+
+
+### Summer Undergraduate Research Fellowship (SURF) ###
+
+- A. Manimaran (2026) Optimizing an aRTistic approach to Defect Detection in Advanced
+  Semiconductor Packages
+- M. Nguyen (2025) Calibration and Validation of X-Ray CT Simulations for
+  Advanced Packaging
+- M. Nguyen (2024) Online Software For Fitting Measurement Error Models
+- D. Sadek (2023) Software For Fitting Measurement Error Models
+- K. Sadek (2021) Designing Experiments to Estimate the Non-linear Response of a
   Spectroradiometer
 - M. Kasner (2016) Simulation Study of the Accuracy of Predictions from Poisson
   Process Extreme Value Models
