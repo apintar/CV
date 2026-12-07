@@ -71,16 +71,6 @@ Office: A263
 - **B.S. in Mathematics**; minor in Computing  
   *Pittsburg State University*, Pittsburg, KS, May, 2003
 
-## Research Interests ##
-
-- Model Selection
-- Bayesian Methods
-- Experiment Design
-- Statistical Computing
-- Measurement Uncertainty
-- Environmental Statistics
-- Machine Learning
-
 ## Professional Experience ##
 
 - **Statistical Engineering Division, National Institute of Standards**
@@ -267,18 +257,17 @@ Office: A263
 
 ### Refereed Book Chapters ###
 
-:::{.reverse}
-3. **Pintar, A.L.**, White, C., and Sung, L., (2020) Bayesian Hierarchical
+- **Pintar, A.L.**, White, C., and Sung, L., (2020) Bayesian Hierarchical
   Models for Service Life Prediction or Polymers in *Service Life Prediction of
   Polymers and Coatings*, eds. C. C. White, M. E. Nichols, and J. E. Pickett,
   William Andrew Publishing, 209-231,
   <https://doi.org/10.1016/B978-0-12-818367-0.00011-4>.
-2. **Pintar, A.L.**, White, C.C., Hunston, D., and Filliben, J.J., (2017)
+- **Pintar, A.L.**, White, C.C., Hunston, D., and Filliben, J.J., (2017)
   Predicting Field Degradation of Sealants Using Accelerated Tests for the NIST
   Solar Sphere in *Service Life Prediction of Polymers and Plastics Exposed to
   Outdoor Weathering*, eds. C. C. White, K. M. White, and J. E. Pickett, Elsevier,
   Cambridge, MA, ISBN 9780323497763.
-1. **Pintar, A.L.**, and Lombardo, F.T., (2013) Mapping Return Values of Extreme
+- **Pintar, A.L.**, and Lombardo, F.T., (2013) Mapping Return Values of Extreme
   Wind Speeds in *Risk Assessment and Evaluation of Predictions*, eds. Ting, M-L.,
   Gail, M., Pfeiffer, R., Satten, G., Cai, T., and Gandy, A., Springer, New York,
   NY.
@@ -318,7 +307,7 @@ Office: A263
 
 ### Unrefereed Book Chapters ###
 
-1. Lombardo, F.T., **Pintar, A.L.**, Possolo, A., Simiu, E., and Yeo, D., 
+- Lombardo, F.T., **Pintar, A.L.**, Possolo, A., Simiu, E., and Yeo, D., 
   \(2013\) Meteorological Extremes. *Encyclopedia of Environmetrics*,
   **4**.
 
@@ -357,21 +346,20 @@ Office: A263
 
 ### Statistics Digest: The Newsletter of the ASQ Statistics Division ###
 
-:::{.reverse}
-4. **Pintar, A.L.**, (Feb. 2016) Message from the Past Chair of the ASQ
+- **Pintar, A.L.**, (Feb. 2016) Message from the Past Chair of the ASQ
   Statistics Division: Bias Corrected and Accelerated Bootstrap Confidence
   Intervals.
-3. **Pintar, A.L.**, (Oct. 2015) Message from the Chair of the ASQ Statistics
+- **Pintar, A.L.**, (Oct. 2015) Message from the Chair of the ASQ Statistics
   Division.
-2. **Pintar, A.L.**, (June 2015) Message from the Chair of the ASQ Statistics
+- **Pintar, A.L.**, (June 2015) Message from the Chair of the ASQ Statistics
   Division.
-1. **Pintar, A.L.**, (Feb. 2015) Message from the Chair of the ASQ Statistics
+- **Pintar, A.L.**, (Feb. 2015) Message from the Chair of the ASQ Statistics
   Division.
 :::
 
 ### Blog Posts ###
 
-1. **Pintar, A.L.**, One Statistical Paradigm to Rule Them All?,
+- **Pintar, A.L.**, One Statistical Paradigm to Rule Them All?,
 <https://www.nist.gov/blogs/taking-measure/one-statistical-paradigm-rule-them-all>
 
 ## Presentations ##
@@ -445,13 +433,16 @@ Office: A263
 
 ### Discussion ###
 
-1. **Pintar, A.L.** The Need and Methods for Routine Inclusion of Model
+- **Pintar, A.L.** The Need and Methods for Routine Inclusion of Model
   Uncertainty in Statistical Results, 2017 Joint Statistical Meetings, Baltimore,
   MD, July, 2017.
 
 ### NIST Seminar ###
 
 :::{.reverse}
+5. **Pintar, A.L.**, Destroying Plastic and Concrete for Science (and Fun),
+  National Academies of Science, Engineering, and Medicine review panel,
+  Gaithersburg, MD, June 21, 2021.
 4. **Pintar, A.L.**, Threshold Averaging With Peaks Over Threshold Extreme Value
   Models for Wind Tunnel Tests, Gaithersburg, MD, March 11, 2020.
 3. **Pintar, A.L.**, Hierarchical Bayesian Models for Accelerated Degradation
@@ -463,20 +454,18 @@ Office: A263
 
 ### Contributed Presentations ###
 
-:::{.reverse}
-4. **Pintar, A.L.**, Anderson-Cook, C.M., and Wu, H., Selecting Linear Models
+- **Pintar, A.L.**, Anderson-Cook, C.M., and Wu, H., Selecting Linear Models
   Under the Bayesian Paradigm With Focus on Good Prediction Over a User-Specified
   Distribution on the Covariate Space, 2011 Joint Statistical Meetings, Miami
   Beach, FL, August, 2011.
-3. **Pintar, A.L.**, Anderson-Cook, C.M., and Wu, H., Prediction-Based Model
+- **Pintar, A.L.**, Anderson-Cook, C.M., and Wu, H., Prediction-Based Model
   Selection, 2009 Joint Statistical Meetings, Washington DC, August, 2009.
-2. **Pintar, A.L.** and Maitra, R., Ordering the Works of Plato, 2007 Spring
+- **Pintar, A.L.** and Maitra, R., Ordering the Works of Plato, 2007 Spring
   Research Conference Ames, IA, May, 2007.
-1. **Pintar, A.L.** and Jayawardhana, A.A., A Simulation Study to Test the
+- **Pintar, A.L.** and Jayawardhana, A.A., A Simulation Study to Test the
   Accuracy of Using Maximum Likelihood Predictive Density in Quality Control
   Assuming the Power Rule Model and the Exponential Distribution, 2005 Joint
   Statistical Meetings, Minneapolis, MN, August, 2005.
-:::
 
 ### Contributed Posters ###
 
@@ -510,67 +499,63 @@ Office: A263
 
 ### Webinars
 
-:::{.reverse}
-2. **Pintar, A.L.**, An Introduction to ANOVA, ASQ Statistics Division, January
+- **Pintar, A.L.**, An Introduction to ANOVA, ASQ Statistics Division, January
   16, 2018.
-1. **Pintar, A.L.**, ANOVA as Model Comparisons, ASQ Blue Ridge Section, May 16,
+- **Pintar, A.L.**, ANOVA as Model Comparisons, ASQ Blue Ridge Section, May 16,
   2018.
-:::
 
 ## Standard Reference Materials ##
 
 Certification of the chemical properties and physical characteristics of
 Standard Reference Materials (SRMs) to be used for measurement assurance and
-calibration is an important part of NIST's mission. The certified or reference
-values included on an SRM certificate establish the official values of the
-relevant quantities (e.g. the the mass fraction of sulfur in a portion of ground
-coal) on the basis of an extensive and often complex experiment designed and
-analyzed at NIST by a statistician in collaboration with a team of
-highly-qualified scientists or engineers.
+calibration is an important part of NIST's mission. The certified values
+included on an SRM certificate establish the official values of the relevant
+quantities (e.g. the the mass fraction of sulfur in a portion of ground coal) on
+the basis of an extensive and often complex experiment designed and analyzed at
+NIST by a statistician in collaboration with a team of highly-qualified
+scientists or engineers.
 
 See this website for more information about SRMs
 <http://www.nist.gov/srm/index.cfm>
 
 A NIST Mathematical Statistician must write an accompanying report of analysis
-for each SRM that they work on, for internal use, and to be reviewed and
-approved by the Chief Statistician of the Statistical Engineering Division. SRMs
-are now also often accompanied by a published technical report, which are listed
-in the *Technical Reports* section above.
+for each SRM worked on, for internal use, and to be reviewed and approved by the
+Chief Statistician of the Statistical Engineering Division. SRMs are now also
+often accompanied by a published technical report, which are listed in the
+*Technical Reports* section above.
 
-:::{.reverse}
-32. **SRM C2415a** Battery Lead (UNS 52770)
-31. **SRM 2910b** Hydroxyapatite
-30. **SRM 2787** Fine Particulate Matter (less than 10 micrometers)
-29. **SRM 2786** Fine Particulate Matter (less than 4 micrometers)
-28. **SRM 2780a** Hard Rock Mine Waste
-27. **SRM 2779** Gulf of Mexico Crude Oil
-26. **SRM 2777** Weathered Gulf of Mexico Crude
-25. **SRM 2718a** Green Petroleum Coke
-24. **SRM 2685c** Bituminous Coal (Nominal Mass Fraction 5% Sulfur)
-23. **SRM 2684c** Bituminous Coal (Nominal Mass Fraction 3% Sulfur)
-22. **SRM 2683c** Bituminous Coal (Nominal Mass Fraction 2 % Sulfur)
-21. **SRM 2682c** Subbituminous Coal (Nominal Mass Fraction 0.5% Sulfur)
-20. **SRM 2454a** Hydrogen in Titanium Alloy (Nominal Mass Fraction 215 mg/kg H)
-19. **SRM 2453a** Hydrogen in Titanium Alloy (Nominal Mass Fraction 125 mg/kg H)
-18. **SRM 2452** Hydrogen in Titanium Alloy (Nominal Mass Fraction 60 mg/kg H)
-17. **SRM 2088** Density Standard for Medical Computed Tomography
-16. **SRM 2087** Dimensional Standard for Medical Computed Tomography
-15. **SRM 1991** Mixed Coal Tar/Petroleum Extract in Methylene Chloride
-14. **SRM 1974c** Organics in Mussel Tissue (*Mytilus edulis*)
-13. **SRM 1957** Organic Contaminants in Non-Fortified Human Serum
-12. **SRM 1635a** Trace Elements in Coal (Subbituminous)
-11. **SRM 1633c** Trace Elements in Coal Fly Ash
-10. **SRM 1632e** Trace Elements in Coal (Bituminous)
-9. **SRM 1584** Priority Pollutant Phenols in Methanol
-8. **SRM 1582** Petroleum Crude Oil
-7.  **SRM 1580** Organics in Shale Oil
-6. **SRM 1453** Thermal Conductivity -- Expanded Polystyrene Board
-5. **SRM 1412a** Multicomponent Glass
-4. **SRM 1085c** Wear Metals in Lubricating Oil
-3. **SRM 612** Trace Elements in Glass.
-2. **SRM 610** Trace Elements in Glass.
-1. **SRM 131h** Refined Cast Iron.
-:::
+- **SRM C2415a** Battery Lead (UNS 52770)
+- **SRM 2910b** Hydroxyapatite
+- **SRM 2787** Fine Particulate Matter (less than 10 micrometers)
+- **SRM 2786** Fine Particulate Matter (less than 4 micrometers)
+- **SRM 2780a** Hard Rock Mine Waste
+- **SRM 2779** Gulf of Mexico Crude Oil
+- **SRM 2777** Weathered Gulf of Mexico Crude
+- **SRM 2718a** Green Petroleum Coke
+- **SRM 2685c** Bituminous Coal (Nominal Mass Fraction 5% Sulfur)
+- **SRM 2684c** Bituminous Coal (Nominal Mass Fraction 3% Sulfur)
+- **SRM 2683c** Bituminous Coal (Nominal Mass Fraction 2 % Sulfur)
+- **SRM 2682c** Subbituminous Coal (Nominal Mass Fraction 0.5% Sulfur)
+- **SRM 2454a** Hydrogen in Titanium Alloy (Nominal Mass Fraction 215 mg/kg H)
+- **SRM 2453a** Hydrogen in Titanium Alloy (Nominal Mass Fraction 125 mg/kg H)
+- **SRM 2452** Hydrogen in Titanium Alloy (Nominal Mass Fraction 60 mg/kg H)
+- **SRM 2088** Density Standard for Medical Computed Tomography
+- **SRM 2087** Dimensional Standard for Medical Computed Tomography
+- **SRM 1991** Mixed Coal Tar/Petroleum Extract in Methylene Chloride
+- **SRM 1974c** Organics in Mussel Tissue (*Mytilus edulis*)
+- **SRM 1957** Organic Contaminants in Non-Fortified Human Serum
+- **SRM 1635a** Trace Elements in Coal (Subbituminous)
+- **SRM 1633c** Trace Elements in Coal Fly Ash
+- **SRM 1632e** Trace Elements in Coal (Bituminous)
+- **SRM 1584** Priority Pollutant Phenols in Methanol
+- **SRM 1582** Petroleum Crude Oil
+- **SRM 1580** Organics in Shale Oil
+- **SRM 1453** Thermal Conductivity -- Expanded Polystyrene Board
+- **SRM 1412a** Multicomponent Glass
+- **SRM 1085c** Wear Metals in Lubricating Oil
+- **SRM 612** Trace Elements in Glass.
+- **SRM 610** Trace Elements in Glass.
+- **SRM 131h** Refined Cast Iron.
 
 ## Teaching and Mentoring ##
 
@@ -696,7 +681,7 @@ in the *Technical Reports* section above.
 ### Editorial ###
 
 - Associate Editor, Transactions on Mathematical Software, *current*.
-- Associate Editor, Statistical Analysis and Data Mining, *past*.
+- Associate Editor, Statistical Analysis and Data Mining, *current*.
 - Associate Editor, Journal of Statistics Education, *past*.
 
 ### Review and Referee ###
@@ -718,7 +703,7 @@ in the *Technical Reports* section above.
 - Quality Engineering
 - Technometrics
 - Transactions on Mathematical Software
-- Washington Editorial Review Board
+- Washington Editorial Review Board (internal NIST review)
 
 ### Conference Chair ###
 
