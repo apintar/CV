@@ -310,7 +310,7 @@ Office: A263
   A.J., Ness, J.M., **Pintar, A.L.**, Pugh, R.S., Ragland, J.M., Reiner, J.L.,
   (2026) Certification of Standard Reference Material® 1974d: Organics in Mussel
   Tissue (Mytilus edulis). *NIST Special Publication 260-274*,
-  <https://doi.org/10.6028/NIST.SP.260‑274>. 
+  <https://doi.org/10.6028/NIST.SP.260-274>. 
 10. Kim, J.H., **Pintar, A.L.**, (2026) SRM 1453a, Expanded Polystyrene board for
   Thermal Conductivity from 282 K to 314 K. *NIST Special Publication 260-261*
   <https://doi.org/10.6028/NIST.SP.260-261>.
