@@ -116,6 +116,36 @@ Office: A263
 ### Refereed Journal Articles ###
 
 ::: {.reverse}
+41. Dixson, R.G., **Pintar, A.L.**, Kline, R.J., Germer, T.A., Liddle, J.A.,
+  Villarrubia, J.S., Stavis, S.M., (2027) Titanic overconfidence -- dark
+  uncertainty can sink hybrid metrology for semiconductor manufacturing.
+  *Proceedings of the IEEE*, **In Press**.
+40. Thonstad, T., Weigand, J.M., Sadek, F., **Pintar, A.L.**, Marcu, S.,
+  Barrett, T.J., Phan, L.T., (2024) Effect Of Alkali-Silica Reaction On The
+  Flexural Behavior Of Beams With Tensile Lap Splices. *Engineering Structures*,
+  **303**, 117532, <https://doi.org/10.1016/j.engstruct.2024.117532>.
+39. Copeland, C.R., **Pintar, A.L.**, Dixson, R.G., Chanana, A., Srinivasan, K.,
+  Westly, D.A., Ilic B.B., Davanco, M.I., Stavis, S.M. (2024) Traceable Localization Enables
+  Accurate Integration Of Quantum Emitters And Photonic Structures With High
+  Yield. *Optica Quantum*, **2(2)**, 72-84,
+  <https://doi.org/10.1364/OPTICAQ.502464>.
+38. Kim, F.H., **Pintar, A.L.**, Scott, J.H.J., Garboczi, E. J., (2023)
+  Evaluation Of Flaw Detection Algorithm Using Simulated X-Ray Computed Tomography
+  Of Ground Truth Data. *Journal of Nondestructive Evaluation, Diagnostics and*
+  *Prognostics of Engineering Systems*, **6(4)**, 041005,
+  *<https://doi.org/10.1115/1.4063170>.
+37. **Pintar, A.L.**, Levine, Z.H., Yoon, H.W., Maxwell, S.E., (2023) Linearity
+  Characterization And Uncertainty Quantification Of Spectroradiometers Via
+  Maximum Likelihood And The Non-Parametric Bootstrap. *Metrologia*, **60(2)**,
+  025002, <https://doi.org/10.1088/1681-7575/acb5f8>.
+36. Madison, A.C., **Pintar, A.L.**, Copeland, C.R., Farkas, N., Stavis, S.M.
+  (2023) Letter to the Editor Concerning "Simultaneous, Single-Particle
+  Measurements of Size and Loading Give Insights into the Structure of
+  Drug-Delivery Nanoparticles". *ACS Nano*, **17(10)**, 8837 -- 8842,
+  <https://doi.org/10.1021/acsnano.2c04894>.
+35. Bose, R., **Pintar, A. L.**, Simiu, E. (2023) Simulation of Atlantic
+  Hurricane Tracks and Features: A Coupled Machine Learning Approach. *Artificial*
+  *Intelligence for the Earth Systems*, **2(2)**, 220060.
 34. Bose, R. **Pintar, A.L.**, Simiu, E., (2022) A Real Time Prediction
   Methodology for Hurricane Evolution Using LSTM Recurrent Neural Networks.
   *Neural Computing & Applications*, **34(20)**, 17491–-17505,
@@ -276,11 +306,31 @@ Office: A263
 ### Technical Reports ###
 
 :::{.reverse}
-6. Weigand, J.M., Sadek, F., Thonstad, T., Marcu, S., Villegas, R., Phan, L.T.,
+11. Hoguet, J.C., Benner, B.A., Jr, Bryan-Sallee, C.E., Ellisor, D.E., Moors,
+  A.J., Ness, J.M., **Pintar, A.L.**, Pugh, R.S., Ragland, J.M., Reiner, J.L.,
+  (2026) Certification of Standard Reference Material® 1974d: Organics in Mussel
+  Tissue (Mytilus edulis). *NIST Special Publication 260-274*,
+  <https://doi.org/10.6028/NIST.SP.260‑274>. 
+10. Kim, J.H., **Pintar, A.L.**, (2026) SRM 1453a, Expanded Polystyrene board for
+  Thermal Conductivity from 282 K to 314 K. *NIST Special Publication 260-261*
+  <https://doi.org/10.6028/NIST.SP.260-261>.
+9. Vetter, T.W., Sallee, C.E., Lang, B.E., Marlow, A.F., Ness, J.M., Paul, R.L.,
+  **Pintar A.L.**, Scruggs, B.E., Sharp, N., Sieber, J.R., Vega, M., (2024)
+  Certification of Standard Reference Material℗ 2693a Bituminous Coal (nominal
+  Mass Fraction 0.5% Sulfur). *NIST Special Publication 260-230*,
+  <https://doi.org/10.6028/NIST.SP.260-230>.
+8. **Pintar, A.L.**, Buchanan, K., Choong, Y. Y., (2022) Voices of First
+  Responders -- Nationwide Public Safety Communication Survey Findings: Statistical
+  Analysis Results Phase 2, Volume 4. *NIST Internal Report 8444*,
+  <https://doi.org/10.6028/NIST.IR.8444>.
+7. Weigand, J.M., Sadek, F., Thonstad, T., Marcu, S., Villegas, R., Phan, L.T.,
   and **Pintar, A.L.**, (2022) Structural Performance of Nuclear Power Plant
   Concrete Structures Affected by Alkali-Silica Reaction (ASR) Task 3: Assessing
   Cyclic Performance of ASR-Affected Concrete Shear Walls. *NIST Technical Note*
-  *2180* <https://doi.org/10.6028/NIST.TN.2180>.
+  *2180*, <https://doi.org/10.6028/NIST.TN.2180>.
+6. Vetter, T.W., Waters, J.F., **Pintar, A.L.**, (2022) Certification of
+  Standard Reference Material® 915c Calcium Carbonate. *NIST Special Publication*
+  *260-223*, <https://doi.org/10.6028/NIST.SP.260-223>
 5. Bose, R., **Pintar, A.L.**, and Simiu, E. (2021) Forecasting the Evolution of
   North Atlantic Hurricanes: A Deep Learning Approach. *NIST Technical Note 2167*,
   <https://doi.org/10.6028/NIST.TN.2167>.
@@ -361,6 +411,12 @@ Office: A263
 
 - **Pintar, A.L.**, One Statistical Paradigm to Rule Them All?,
 <https://www.nist.gov/blogs/taking-measure/one-statistical-paradigm-rule-them-all>
+
+### Book Reviews ###
+
+- **Pintar, A.L.**, (2022) Statistical Inference via Data Science: A Modern Dive
+  into R and the Tidyverse. *Journal of Quality Technology*, **54(1)**, pp.
+  120–121, <https://doi.org/10.1080/00224065.2020.1848366>
 
 ## Presentations ##
 
@@ -470,6 +526,9 @@ Office: A263
 ### Contributed Posters ###
 
 :::{.reverse}
+10. **Pintar, A.L.**, Levine, Z.H., Yoon, H.W., and Maxwell, S.E., Linearity
+  Characterization and Uncertainty Quantification for Spectroradiometers, 2022
+  Joint Statistical Meetings, Washington D.C., August 9, 2022.
 9. **Pintar, A.L.**, Levine, Z.H., Yoon, H.W., and Maxwell, S.E., Linearity
   Characterization and Uncertainty Quantification for Spectroradiometers, ITL
   Science Day, virtual, October 28, 2021.
@@ -532,6 +591,7 @@ often accompanied by a published technical report, which are listed in the
 - **SRM 2779** Gulf of Mexico Crude Oil
 - **SRM 2777** Weathered Gulf of Mexico Crude
 - **SRM 2718a** Green Petroleum Coke
+- **SRM 2693a** Bituminous Coal (Nominal Mass Fraction 0.5 % Sulfur) 
 - **SRM 2685c** Bituminous Coal (Nominal Mass Fraction 5% Sulfur)
 - **SRM 2684c** Bituminous Coal (Nominal Mass Fraction 3% Sulfur)
 - **SRM 2683c** Bituminous Coal (Nominal Mass Fraction 2 % Sulfur)
@@ -542,17 +602,20 @@ often accompanied by a published technical report, which are listed in the
 - **SRM 2088** Density Standard for Medical Computed Tomography
 - **SRM 2087** Dimensional Standard for Medical Computed Tomography
 - **SRM 1991** Mixed Coal Tar/Petroleum Extract in Methylene Chloride
+- **SRM 1974d** Organics in Mussel Tissue (*Mytilus edulis*)
 - **SRM 1974c** Organics in Mussel Tissue (*Mytilus edulis*)
 - **SRM 1957** Organic Contaminants in Non-Fortified Human Serum
 - **SRM 1635a** Trace Elements in Coal (Subbituminous)
 - **SRM 1633c** Trace Elements in Coal Fly Ash
-- **SRM 1632e** Trace Elements in Coal (Bituminous)
+- **SRM 1632e** Trace Elements in Coal (Bituminous) -- *now RM 84992*
 - **SRM 1584** Priority Pollutant Phenols in Methanol
 - **SRM 1582** Petroleum Crude Oil
 - **SRM 1580** Organics in Shale Oil
+- **SRM 1453a** Thermal Conductivity -- Expanded Polystyrene Board
 - **SRM 1453** Thermal Conductivity -- Expanded Polystyrene Board
 - **SRM 1412a** Multicomponent Glass
 - **SRM 1085c** Wear Metals in Lubricating Oil
+- **SRM 915c** Calcium Carbonate
 - **SRM 612** Trace Elements in Glass.
 - **SRM 610** Trace Elements in Glass.
 - **SRM 131h** Refined Cast Iron.
@@ -638,8 +701,7 @@ often accompanied by a published technical report, which are listed in the
 - Coordinate a STEM program for the kindergarten class of the NIST Child Care
   Center.  My effort consists of recruiting NIST scientists willing to give
   laboratory tours and/or lead STEM activities with the kindergarten class, and
-  scheduling the tours/activities, 2017
-  -- present.
+  scheduling the tours/activities, 2017 -- 2023.
 - Judge for the high school Mathematics and Physics category of the 2016
   Montgomery County Science Fair held on March 12, 2016.
 - Richard Montgomery High School Career Day, presentation about NIST,
@@ -686,6 +748,8 @@ often accompanied by a published technical report, which are listed in the
 
 ### Review and Referee ###
 
+- Radiation Physics and Chemistry
+- Applied Radiation and Isotopes
 - Applied Stochastic Models in Business and Industry
 - ASTM (Standards)
 - Environmental Science and Technology
@@ -728,8 +792,10 @@ often accompanied by a published technical report, which are listed in the
 
 ### American Statistical Association ###
 
+- **Committee Member**, Deming Lecturer Award, *current*.
 - **Committee Member**, W.J. Youden Award in Interlaboratory Testing, *current*.
-- **Committee Member**, Mary G. and Joseph Natrella Scholarship, *current*.
+- **Committee Chair**, Mary G. and Joseph Natrella Scholarship, *current*.
+- **Committee Member**, Mary G. and Joseph Natrella Scholarship, *past*.
 
 ### DATAWorks Workshop ###
 
