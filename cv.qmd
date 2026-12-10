@@ -89,6 +89,9 @@ Office: A263
 
 ## Honors & Awards ##
 
+- ITL Outstanding Mentorship Award, Gaithersburg, MD, 2026, for exceptional
+  mentorship to students, post-doctoral fellows, and colleagues - especially as it
+  relates to statistical applications at NIST.
 - Presented the W.J. Youden Memorial Address at the 2024 Fall Technical
   Conference, Youden's Enduring Legacy at NIST.
 - NIST Measurement Services Council award, NIST, Gaithersburg, MD, 2024, for
@@ -314,6 +317,17 @@ Office: A263
   *Chance*, **23(3)**, 13 -- 17.
 :::
 
+### Refereed Conference Proceedings ###
+
+- Kim, F.H., Kafka, O., Shiam, I.F., **Pintar, A.L.**, Scott, J.H.J, Wu, J.A.,
+  Zhang, J., Asadizanjani, N., (2026) X-Ray Computed Tomography and Laminography
+  Measurements of a 3D-Stacked IC. *IMAPSource Proceedings 2026 (Symposium)*,
+  486–91, <https://doi.org/10.4071/001c.173628>.
+- Wu, J.A., Craig, P.J., Zhang, J., Scott, J.H.J., **Pintar, A.L.**, Asadi, N.,
+  Kim, F.H., (2026) Towards a Framework for Evaluating X-Ray-Based Volumetric
+  Image Segmentation, *2026 IEEE Physical Assurance and Inspection of Electronics*
+  *(PAINE)*, 1-6, <https://doi.org/10.1109/PAINE71115.2026.11819992>.
+
 ### Refereed Book Chapters ###
 
 - **Pintar, A.L.**, White, C., and Sung, L., (2020) Bayesian Hierarchical
@@ -455,6 +469,8 @@ Office: A263
 ### Invited ###
 
 :::{.reverse}
+26. **Pintar, A.L.**, Dark Uncertainty Imperils Hybrid Metrology for
+  Semiconductors, 2026 Fall Technical Conference, Charlotte, NC, October 8, 2026
 25. **Pintar, A.L.**, Calibration and Uncertainty Quantification for Estimating
   Topographic Speedup Factors with CFD Models, 2024 Fall Technical Conference,
   Nashville, TN, October 9, 2024.
@@ -590,6 +606,14 @@ Office: A263
 ### Contributed Posters ###
 
 :::{.reverse}
+15. Salem, M., **Pintar, A.L.**, Liao, K-T., Copeland, C.R., Madison, A.C.,
+  Stavis, S.M.,  Old Problems, New Priors: Shrinking Big Posteriors on Small
+  Particles, 2025 ITL Science Day, Gaithersbug, MD, March 26, 2026.
+14. Thornton, S.M., Stavis, S.M., **Pintar, A.L.**, Nanoparticles -- Big Errors,
+  2025 ITL Science Day, Gaithersburg, MD, March 26, 2026.
+13. Thornton S.M., Windover D., Katz M., Cordova I., Villarrubia J., Stavis
+  S.M., **Pintar A.L.**, Hybrid Metrology: Nothing if not Consistent, 2026 SPIE
+  Advanced Lithography + Patterning, San Jose, CA, February, 2026.
 12. **Pintar, A.L.**, Hwang, Y., Yeo, D., Estimating Topographic Speedup Factors
   with CFD Simulations: Calibration and UQ, 2024 ITL Science Day, Gaithersburg,
   MD, November 14, 2024
@@ -734,9 +758,14 @@ often accompanied by a published technical report, which are listed in the
 
 ### Tutorials ###
 
-- **Pintar, A.L.**, Some Common Experiment Designs, November 4, 2020, for a group in
-   the NIST Engineering Laboratory, and on January 6, 2021 for a group in the
-   NIST Physical Measurement Laboratory.
+- **Pintar, A.L.**, Madison, A.C., Copeland, C.R., Natalia, F., Stavis, S.M.,
+  Measurement Error Models​ for Nanotechnology, October 22, 2026, for the ISO
+  TC229-Nanotechnology.
+- **Pintar, A.L.**, Statistical Methods for Metrology, May 20, 2026, for the
+  IEEE P4010 working group.
+- **Pintar, A.L.**, Some Common Experiment Designs, November 4, 2020, for a
+  group in the NIST Engineering Laboratory, and on January 6, 2021 for a group in
+  the NIST Physical Measurement Laboratory.
 - **Pintar, A.L.**, R Introduction: Lesson Two, NIST, Gaithersburg, MD, February
   28, 2018.
 - **Pintar, A.L.**, R Introduction: Lesson One, NIST, Gaithersburg, MD, February
@@ -772,6 +801,9 @@ often accompanied by a published technical report, which are listed in the
 
 ### Educational Outreach ###
 
+- Adventures in Science at NIST, November 7, 2026.
+- NIST Summer Institute, July 7, 2026.
+- STEM fair at Jones Lane Elementary School, February, 2026.
 - Coordinate a STEM program for the kindergarten class of the NIST Child Care
   Center.  My effort consists of recruiting NIST scientists willing to give
   laboratory tours and/or lead STEM activities with the kindergarten class, and
